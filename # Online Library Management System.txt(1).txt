@@ -1,0 +1,56 @@
+# Online Library Management System (C++)
+
+## Description
+This project is an Online Library Management System developed using C++ and Object-Oriented Programming (OOP) concepts. It allows management of books in a library such as adding, removing, searching, borrowing, and returning books.
+
+This project was created as part of the BSD 122 Object-Oriented Programming I course.
+
+---
+
+## Features
+- Add books to the library  
+- Remove books from the library  
+- Search for books by title  
+- Borrow and return books  
+- Display all books  
+
+---
+
+## OOP Concepts Used
+- Encapsulation  
+- Abstraction  
+- Modularity  
+
+---
+
+## Files
+- `library.cpp` – Contains the source code for the program
+
+---
+
+## How to Compile and Run
+
+1. Open a terminal in the project folder  
+2. Compile the program using:g++ library.cpp -o library
+3. Run the program using:./library
+
+---
+
+## Test Cases
+
+### Positive Tests
+- Add a new book  
+- Borrow an available book  
+- Return a borrowed book  
+
+### Negative Tests
+- Borrow a book that is already borrowed  
+- Search for a non-existing book  
+- Remove a book that does not exist  
+
+---
+
+
+
+
+
