@@ -1,0 +1,114 @@
+# Online Library Management System
+
+## Overview
+This project is an **Online Library Management System** implemented in C++ using Object-Oriented Programming (OOP) principles. The system manages library operations including adding, removing, searching, borrowing, and returning books.
+
+## Features
+- ✅ Add new books to the library
+- ✅ Remove books from the library
+- ✅ Search for books by title
+- ✅ Borrow available books
+- ✅ Return borrowed books
+- ✅ Display all books in the library
+
+## Classes
+
+### Book Class
+Represents a book in the library with the following attributes:
+- `bookID`: Unique identifier for the book
+- `title`: Title of the book
+- `author`: Author of the book
+- `isAvailable`: Availability status
+
+**Methods:**
+- `borrowBook()`: Marks the book as borrowed
+- `returnBook()`: Marks the book as available
+- `display()`: Displays book information
+
+### User Class
+Represents a library user with:
+- `userID`: Unique identifier for the user
+- `name`: Name of the user
+
+**Methods:**
+- `display()`: Displays user information
+
+### Library Class
+Manages the collection of books with:
+- Vector of `Book` objects
+
+**Methods:**
+- `addBook()`: Adds a new book to the library
+- `removeBook()`: Removes a book by ID
+- `searchBook()`: Searches for a book by title
+- `borrowBook()`: Handles book borrowing
+- `returnBook()`: Handles book returns
+- `displayBooks()`: Shows all books
+
+## OOP Concepts Used
+- **Encapsulation**: Data members are private, accessed through public methods
+- **Abstraction**: Complex operations are hidden behind simple interfaces
+- **Modularity**: System divided into distinct classes with specific responsibilities
+
+## Test Cases
+
+### Positive Test Cases
+- Adding books to the library
+- Borrowing available books
+- Returning borrowed books
+- Searching for existing books
+
+### Negative Test Cases
+- Attempting to borrow unavailable books
+- Searching for non-existing books
+- Borrowing already borrowed books
+
+## How to Run
+
+### Compilation
+```bash
+g++ library_system.cpp -o library_system
+```
+
+### Execution
+```bash
+./library_system
+```
+
+## Sample Output
+```
+Book added successfully.
+Book added successfully.
+
+All Books:
+ID: 1, Title: C++ Basics, Author: Bjarne, Status: Available
+ID: 2, Title: Data Structures, Author: Mark, Status: Available
+
+Searching for C++ Basics:
+ID: 1, Title: C++ Basics, Author: Bjarne, Status: Available
+
+Borrowing Book ID 1:
+Book borrowed successfully.
+
+Attempting to borrow same book again:
+Book is not available.
+
+Returning Book ID 1:
+Book returned successfully.
+
+Removing Book ID 2:
+Book removed successfully.
+
+Final Book List:
+ID: 1, Title: C++ Basics, Author: Bjarne, Status: Available
+```
+
+## Requirements
+- C++ Compiler (g++, clang, or MSVC)
+- C++11 or later
+
+## Author
+Assignment 1: Online Library Management System
+
+## License
+This is an educational project.
